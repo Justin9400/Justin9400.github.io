@@ -12,6 +12,15 @@ export const timelineData: TimelineData[] = [
     side: 'left',
   },
   {
+    id: 3,
+    year: '',
+    title: 'Developer & Co-founder · ProFront Web Design',
+    description:
+      'Collaborate with customers to design, develop, deploy, and maintain modern, responsive websites.',
+    img: 'https://raw.githubusercontent.com/Justin9400/Justin9400.github.io/master/src/images/ProFront.svg',
+    side: 'right',
+  },
+  {
     id: 2,
 
     year: 'August 2019 - May 2023',
