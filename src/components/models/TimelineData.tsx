@@ -4,6 +4,6 @@ export interface TimelineData {
   title: string;
   description: string;
   img: string;
-  link: string;
+  link?: string;
   side: string;
 }
