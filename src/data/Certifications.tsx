@@ -25,4 +25,16 @@ export const certifications: Icon[] = [
     url: 'https://learn.microsoft.com/en-us/users/justinkachornvanich-6272/credentials/6340f16d132cfd69?ref=https%3A%2F%2Fwww.linkedin.com%2F',
     name: 'Microsoft AZ-900',
   },
+  {
+    id: 3,
+    icon: (
+      <img
+        src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg"
+        alt="Microsoft Certified: Azure AI Fundamentals"
+        className="h-20"
+      />
+    ),
+    url: 'https://learn.microsoft.com/api/credentials/share/en-us/JustinKachornvanich-6272/927B2D8D93A7EFC9?sharingId=49C3E74E2389B068',
+    name: 'Microsoft AI-901',
+  },
 ];
