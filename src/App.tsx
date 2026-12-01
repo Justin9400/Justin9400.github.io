@@ -14,6 +14,7 @@ const navigation = [
 const experienceSkills: Record<number, string[]> = {
   1: ['Software Engineering', 'Web Development'],
   2: ['Computer Science', 'Data Science', 'Mathematics'],
+  3: ['Web Design', 'Web Development'],
 };
 
 function ProjectRow({ project }: { project: Project }) {
@@ -91,7 +92,7 @@ export const App = () => {
       <section id="experience" className="section">
         <h2>Experience</h2>
         <div className="experience-list">{timelineData.map(item => <article className="experience-row" key={item.id}>
-          <p className="date">{item.year}</p><div><h3><a href={item.link} target="_blank" rel="noreferrer">{item.title} <ArrowUpRight size={15} aria-hidden="true" /></a></h3><p>{item.description}</p><ul className="tags" aria-label="Skills">{(experienceSkills[item.id] ?? []).map(skill => <li key={skill}>{skill}</li>)}</ul></div>
+          <p className="date">{item.year}</p><div><h3>{item.link ? <a href={item.link} target="_blank" rel="noreferrer">{item.title} <ArrowUpRight size={15} aria-hidden="true" /></a> : item.title}</h3><p>{item.description}</p><ul className="tags" aria-label="Skills">{(experienceSkills[item.id] ?? []).map(skill => <li key={skill}>{skill}</li>)}</ul></div>
         </article>)}</div>
       </section>
       <section id="projects" className="section"><h2>Projects</h2><div className="project-list">{codingProjects.map(project => <ProjectRow key={project.id} project={project} />)}</div></section>
